@@ -10,7 +10,7 @@ namespace LeedCodeProgram
     {
         static void Main(string[] args)
         {
-            #region 1_AddTwo.cs
+            #region 1_AddTwo
             /*
             AddTwo obj = new AddTwo();
             int[] p;
@@ -22,7 +22,7 @@ namespace LeedCodeProgram
 
             #endregion
 
-            #region 2_Add_Two_Numbers.cs
+            #region 2_Add_Two_Numbers
             /*
             Add_Two_Numbers obj = new Add_Two_Numbers();
             int[] arr1 = { 2, 4, 3 };
@@ -49,12 +49,31 @@ namespace LeedCodeProgram
 
             #endregion
 
+            #region 3_Longest_Substring
+            Longest_Substring obj = new Longest_Substring();
+            string s = "abcabcbb";
+            Console.WriteLine("The input string is " + s);
+            int len = obj.longsetUniqueSubstr(s);
+            Console.WriteLine("The length of the longest non-repeating character substing is : " + len);
+            Console.ReadLine();
+            #endregion
+
+            #region 12_Numbers_to_Integer
+            /*
+            Numbers_to_Roman obj = new Numbers_to_Roman();
+            int num = 1994;
+            string res = obj.IntToRoman1(num);
+            Console.WriteLine("{0}:{1}", num, res);
+            Console.ReadLine(); */
+            #endregion
+
             #region 13_Roman_to_Integer
+            /*
             Roman_to_Integer obj = new Roman_to_Integer();
             string s = "MCMXCIV";
             int res = obj.RomanToInt(s);
             Console.WriteLine("{0}:{1}", s, res);
-            Console.ReadLine();
+            Console.ReadLine(); */
             #endregion
         }
     }
