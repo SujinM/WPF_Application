@@ -1,0 +1,30 @@
+﻿<Window x:Class="CustomButtonWithResourceDictionaries.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CustomButtonWithResourceDictionaries"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+   
+    <Grid>
+        <Button Content="Button" 
+                FontSize="26" 
+                HorizontalAlignment="Left" 
+                Margin="172,131,0,0" 
+                VerticalAlignment="Top" 
+                Height="150" 
+                Width="150"
+                Style="{DynamicResource MyCustomButtonStyle}">
+        </Button>
+        <Button Content="Button" 
+                FontSize="26" 
+                HorizontalAlignment="Left" 
+                Margin="467,131,0,0" 
+                VerticalAlignment="Top" 
+                Height="150" 
+                Width="150"
+                Style="{DynamicResource BlueGlassBtn}">
+        </Button>
+    </Grid>
+</Window>
