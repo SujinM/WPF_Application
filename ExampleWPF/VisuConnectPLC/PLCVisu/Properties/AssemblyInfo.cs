@@ -7,12 +7,12 @@ using System.Windows;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("GUIFrontend")]
+[assembly: AssemblyTitle("PLCVisu")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("Home")]
-[assembly: AssemblyProduct("GUIFrontend")]
-[assembly: AssemblyCopyright("Copyright © sujin 2022")]
+[assembly: AssemblyCompany("centrotherm international AG")]
+[assembly: AssemblyProduct("PLCVisu")]
+[assembly: AssemblyCopyright("Copyright © centrotherm international AG 2024")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
