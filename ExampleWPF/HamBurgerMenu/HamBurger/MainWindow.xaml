@@ -1,0 +1,49 @@
+﻿<Window x:Class="HamBurger.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HamBurger"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#FFC5C1C1" >
+        <Grid VerticalAlignment="Top" Height="50" Background="#FF1172C7"/>
+        <Grid HorizontalAlignment="Left" Width="150" Background="#FF1172C7">
+            <StackPanel>
+                <Grid Height="150" Background="White"></Grid>
+                <ListView BorderBrush="Transparent" Background="Transparent">
+                    <ListViewItem FontFamily="Century Goethic" FontSize="14" Height="30" FontWeight="Bold" HorizontalAlignment="Left" Foreground="White">
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="/Icons/Home.png" Height="20"/>
+                            <TextBlock Text="Home" Margin="15 0 0 0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ListViewItem>
+                    <ListViewItem FontFamily="Century Goethic" FontSize="14" Height="30" FontWeight="Bold" HorizontalAlignment="Left" Foreground="White">
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="/Icons/Email.png" Height="20"/>
+                            <TextBlock Text="Inbox" Margin="15 0 0 0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ListViewItem>
+                    <ListViewItem FontFamily="Century Goethic" FontSize="14" Height="30" FontWeight="Bold" HorizontalAlignment="Left" Foreground="White">
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="/Icons/Send.png" Height="20"/>
+                            <TextBlock Text="Send Item" Margin="15 0 0 0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ListViewItem>
+                    <ListViewItem FontFamily="Century Goethic" FontSize="14" Height="30" FontWeight="Bold" HorizontalAlignment="Left" Foreground="White">
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="/Icons/Spam.png" Height="20"/>
+                            <TextBlock Text="Spam" Margin="15 0 0 0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ListViewItem>
+                    <ListViewItem FontFamily="Century Goethic" FontSize="14" Height="30" FontWeight="Bold" HorizontalAlignment="Left" Foreground="White">
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="/Icons/Settings.png" Height="20"/>
+                            <TextBlock Text="Settings" Margin="15 0 0 0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ListViewItem>
+                </ListView>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
