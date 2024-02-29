@@ -13,5 +13,27 @@
     WindowStartupLocation="CenterScreen"
     WindowStyle="None"
     mc:Ignorable="d">
-    <Grid />
+    <Grid>
+        <!--  // window Borrder //  -->
+        <Border Background="#212529" CornerRadius="20" />
+
+
+        <Grid>
+            <!--  // Base Grid //  -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="228" />
+                <ColumnDefinition Width="622" />
+            </Grid.ColumnDefinitions>
+
+            <!--  // Navigation Panel //  -->
+            <Grid Width="228" HorizontalAlignment="Left">
+                <Border Background="#272B2F" CornerRadius="20 0 20 0" />
+
+                <StackPanel Width="228" Height="400" />
+
+            </Grid>
+
+        </Grid>
+
+    </Grid>
 </Window>
