@@ -72,6 +72,18 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="Styles\Image.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Styles\Page.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Styles\Text.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs">
@@ -104,6 +116,27 @@
   <ItemGroup>
     <Resource Include="Images\shutdown_gr.png" />
     <Resource Include="Images\shutdown_rd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_customer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_order.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_product.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_shipment.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\img_transaction.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
