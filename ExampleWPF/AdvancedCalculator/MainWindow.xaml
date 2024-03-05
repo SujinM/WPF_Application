@@ -6,6 +6,7 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="clr-namespace:AdvancedCalculator"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="clr-namespace:AdvancedCalculator.ViewModels"
     Title="MainWindow"
     Width="850"
     Height="600"
@@ -14,10 +15,12 @@
     WindowStartupLocation="CenterScreen"
     WindowStyle="None"
     mc:Ignorable="d">
+    <Window.DataContext>
+        <vm:MainViewModel />
+    </Window.DataContext>
     <Grid>
         <!--  // window Borrder //  -->
         <Border Background="#212529" CornerRadius="20" />
-
 
         <Grid>
             <!--  // Base Grid //  -->
@@ -34,7 +37,7 @@
 
                     <!--  // Time To Decimal //  -->
                     <Menu:Btn
-                        Command="{Binding TimeToDecimalCommand}"
+                        Command="{Binding TimeCalcCommand}"
                         IsChecked="True"
                         Style="{StaticResource MenBtnStyle}">
                         <Grid>
@@ -43,17 +46,28 @@
                         </Grid>
                     </Menu:Btn>
                     <!--  // Time To Decimal //  -->
-                    <Menu:Btn Command="{Binding TimeToDecimalCommand}" Style="{StaticResource MenBtnStyle}">
+                    <Menu:Btn Command="{Binding PercentCalcCommand}" Style="{StaticResource MenBtnStyle}">
+                        <Grid>
+                            <Image Source="Images/img_product.png" Style="{StaticResource Image_Style}" />
+                            <TextBlock Style="{StaticResource Text_Style}" Text="Percentage" />
+                        </Grid>
+                    </Menu:Btn>
+                    <!--  // Ip View TextBox //  -->
+                    <Menu:Btn Command="{Binding PercentCalcCommand}" Style="{StaticResource MenBtnStyle}">
                         <Grid>
                             <Image Source="Images/img_product.png" Style="{StaticResource Image_Style}" />
                             <TextBlock Style="{StaticResource Text_Style}" Text="Percentage" />
                         </Grid>
                     </Menu:Btn>
                 </StackPanel>
-
             </Grid>
-
+            <Grid Grid.Column="1">
+                <ContentControl x:Name="Pages" Content="{Binding CurrentView}" />
+            </Grid>
         </Grid>
-
+        <Button
+            x:Name="CloseApp"
+            Click="CloseApp_Click"
+            Style="{StaticResource ExitApp}" />
     </Grid>
 </Window>
