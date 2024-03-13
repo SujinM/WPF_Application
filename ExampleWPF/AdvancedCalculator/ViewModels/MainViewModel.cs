@@ -23,7 +23,7 @@ namespace AdvancedCalculator.ViewModels
 
         private void Time(object obj) => CurrentView = new TimeCalcViewModel();
         private void Percent(object obj) => CurrentView = new PercentCalcViewModel();
-		private void IPView(object obj) => CurrentView = new 
+		//private void IPView(object obj) => CurrentView = new IPViewTextBoxViewModel();
 
         public MainViewModel()
         {

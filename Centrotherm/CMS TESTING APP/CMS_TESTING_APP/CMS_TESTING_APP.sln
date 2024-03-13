@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CMS_TESTING_APP", "CMS_TESTING_APP\CMS_TESTING_APP.csproj", "{81BD0A27-FE25-4CC2-8C01-C4FCA868AFC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81BD0A27-FE25-4CC2-8C01-C4FCA868AFC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81BD0A27-FE25-4CC2-8C01-C4FCA868AFC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81BD0A27-FE25-4CC2-8C01-C4FCA868AFC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81BD0A27-FE25-4CC2-8C01-C4FCA868AFC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D254D8D-FC7B-4B19-A7B5-3B925418BA1D}
+	EndGlobalSection
+EndGlobal

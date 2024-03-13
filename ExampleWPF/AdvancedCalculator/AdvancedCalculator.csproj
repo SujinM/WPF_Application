@@ -59,13 +59,9 @@
     <Compile Include="Utilities\Btn.cs" />
     <Compile Include="Utilities\RelayCommand.cs" />
     <Compile Include="Utilities\ViewModelBase.cs" />
-    <Compile Include="ViewModels\IPViewTextBoxViewModel.cs" />
     <Compile Include="ViewModels\MainViewModel.cs" />
     <Compile Include="ViewModels\PercentCalcViewModel.cs" />
     <Compile Include="ViewModels\TimeCalcViewModel.cs" />
-    <Compile Include="Views\IPViewTextBox.xaml.cs">
-      <DependentUpon>IPViewTextBox.xaml</DependentUpon>
-    </Compile>
     <Compile Include="Views\PercentageCalc.xaml.cs">
       <DependentUpon>PercentageCalc.xaml</DependentUpon>
     </Compile>
@@ -101,10 +97,6 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="Utilities\DataTemplate.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Views\IPViewTextBox.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

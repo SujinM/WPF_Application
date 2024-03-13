@@ -13,14 +13,14 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace AdvancedCalculator.Views
+namespace CMS_TESTING_APP
 {
     /// <summary>
-    /// Interaction logic for IPViewTextBox.xaml
+    /// Interaction logic for MainWindow.xaml
     /// </summary>
-    public partial class IPViewTextBox : UserControl
+    public partial class MainWindow : Window
     {
-        public IPViewTextBox()
+        public MainWindow()
         {
             InitializeComponent();
         }

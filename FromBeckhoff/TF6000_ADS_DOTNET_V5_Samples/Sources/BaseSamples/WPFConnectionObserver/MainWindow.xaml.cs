@@ -25,7 +25,8 @@ namespace S40_WPFConnectionObserver
             // Otherwise we could stay in the 'Lost' connection state for 21 Seconds by default before
             // a reconnection is possible again.
             SessionSettings settings = SessionSettings.FastWriteThrough;
-            _session = new AdsSession(AmsNetId.Local, 10000, settings);
+            //_session = new AdsSession(AmsNetId.Local, 10000, settings);
+            _session = new AdsSession(new AmsNetId("10.108.21.80.1.1"), 851, settings);
 
             IConnection connection = _session.Connect();
             tbConnectionState.Text = connection.ConnectionState.ToString();

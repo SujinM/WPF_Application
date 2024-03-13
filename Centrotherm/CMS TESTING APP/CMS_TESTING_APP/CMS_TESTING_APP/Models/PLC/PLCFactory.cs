@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AdvancedCalculator.ViewModels
+namespace CMS_TESTING_APP.Models.PLC
 {
-    public class IPViewTextBoxViewModel
+    internal class PLCFactory
     {
     }
 }

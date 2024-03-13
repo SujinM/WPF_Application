@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcAutomation", "TcAutomation.csproj", "{2678F398-CC08-4208-9392-9659A2E9C7FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2678F398-CC08-4208-9392-9659A2E9C7FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2678F398-CC08-4208-9392-9659A2E9C7FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2678F398-CC08-4208-9392-9659A2E9C7FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2678F398-CC08-4208-9392-9659A2E9C7FC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBAA29E2-CDD8-4198-A265-5DD9247265DC}
+	EndGlobalSection
+EndGlobal
